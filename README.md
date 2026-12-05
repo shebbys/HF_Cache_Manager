@@ -1,6 +1,6 @@
 # HF Cache Manager
 
-Native SwiftUI app for managing Hugging Face caches on Apple silicon and Intel Macs running macOS 13 Ventura or later.
+Native SwiftUI app for managing Hugging Face caches on Apple silicon and Intel Macs running macOS 13 Ventura or later. Built with **GPT-6.2 Sol (High)**.
 
 ## Features
 

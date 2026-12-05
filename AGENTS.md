@@ -1,5 +1,7 @@
 # HF Cache Manager
 
+The model used for this project was **GPT-6.2 Sol (High)**.
+
 This file defines the current product requirements and records known limitations. Use the current UI names and preserve existing cache contents, queue state, and peer trust when changing the app.
 
 ## Platform and tools

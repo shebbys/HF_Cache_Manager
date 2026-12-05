@@ -1,5 +1,9 @@
 .build/
-dist/
+/dist/*
+!/dist/HF Cache Manager.app/
+!/dist/intel/
+/dist/intel/*
+!/dist/intel/HF Cache Manager.app/
 .venv/
 .DS_Store
 __pycache__/

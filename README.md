@@ -1,6 +1,22 @@
 # HF Cache Manager
 
-Native SwiftUI app for macOS 13 or later. Open this folder in Xcode as a Swift package, or build a launchable app with:
+Native SwiftUI app for managing Hugging Face caches on Apple silicon and Intel Macs running macOS 13 Ventura or later.
+
+## Features
+
+- **Peer-to-peer (distributed) cache management.** Each Mac manages its own caches and download queue. Discover peers on the local network, reconnect automatically to approved Macs, and share cache inventories and download progress over encrypted connections.
+- **Manage caches across drives.** Add independent Hugging Face home and hub folders, see free space for each cache, and browse local and peer model sizes.
+- **Find duplicate models.** Browse **All Caches** or a single cache, see how many copies exist, and jump to a specific copy by cache and Mac name.
+- **Queue downloads to a chosen cache.** Download Hugging Face repositories and files linked in GGUF, MLX, Safetensors, or NPZ format. Send Hub downloads to a local drive or a connected peer, and pause, resume, cancel, or retry jobs in the persistent queue.
+- **Quick queue from the menu bar.** Check activity and add a download from the macOS menu bar.
+- **Copy and move cached models.** Choose a destination in the transfer sheet and track progress for copies, moves, and downloads in **Transfers**, with copyable error details.
+- **Verify and repair models.** Check model files and their shards against published checksums with bounded memory. Use **Verify All** for a cache or **Fix** to fetch missing files for the affected revision.
+- **Upgrade and delete models.** Keep the old entry until an upgrade finishes, queue updates with **Upgrade All**, or delete a Hugging Face repository from the selected cache.
+- **Keep your setup across updates.** Restore cache settings, peer approvals, verification records, and the download queue after a restart, with a separate preferences backup.
+
+## Build
+
+Open this folder in Xcode as a Swift package, or build a launchable app with:
 
 ```sh
 ./build-app.sh

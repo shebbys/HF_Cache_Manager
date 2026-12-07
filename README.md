@@ -56,3 +56,7 @@ For network transfers, click the network icon in the manager toolbar on each Mac
 With the updated app on both Macs, the first connection pins the peer’s certificate after approval. With network sharing enabled, the app automatically reconnects when it discovers a previously approved peer with the same certificate. Remote transfer and upgrade requests still ask the cache host for approval.
 
 Peer connections use encrypted TCP over the local network. Install this build on both Macs to use peer sharing. Existing peer certificates and approvals are kept across the update.
+
+## License
+
+HF Cache Manager is available free for permitted noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use requires separate permission from the copyright holder. Models managed by the app are subject to their own licenses.
